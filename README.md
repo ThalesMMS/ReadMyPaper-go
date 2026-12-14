@@ -43,7 +43,7 @@ A more detailed technical description is available in [ARCHITECTURE.md](ARCHITEC
 
 ### Common
 
-- Go **1.24.1** or newer;
+- Go **1.26.12** or newer, with the latest security patches for your Go release;
 - Python **3.10-3.12** for the TTS backends when running from source; the self-contained macOS package already embeds Python 3.12 and the TTS packages;
 - internet access the first time each voice/model is used; after that, artifacts are kept in the local cache.
 
